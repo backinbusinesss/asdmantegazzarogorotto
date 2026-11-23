@@ -653,8 +653,28 @@
     "lat": 45.367337,
     "lng": 9.109895999999999
    },
-   "result": null,
-   "sets": []
+   "result": [
+    1,
+    3
+   ],
+   "sets": [
+    [
+     22,
+     25
+    ],
+    [
+     13,
+     25
+    ],
+    [
+     25,
+     14
+    ],
+    [
+     18,
+     25
+    ]
+   ]
   },
   {
    "id": 33602,
@@ -1286,6 +1306,23 @@
    "pos": 4
   },
   {
+   "team": "ALVOLLEY ZELIG",
+   "played": 3,
+   "won": 1,
+   "lost": 2,
+   "points": 3,
+   "sets_won": 3,
+   "sets_lost": 7,
+   "pts_won": 198,
+   "pts_lost": 228,
+   "form": [
+    "L",
+    "L",
+    "W"
+   ],
+   "pos": 5
+  },
+  {
    "team": "MANTEGAZZA ROGOROTTO",
    "played": 3,
    "won": 1,
@@ -1300,40 +1337,25 @@
     "L",
     "L"
    ],
-   "pos": 5
-  },
-  {
-   "team": "JURASSICI GOLD",
-   "played": 2,
-   "won": 0,
-   "lost": 2,
-   "points": 1,
-   "sets_won": 2,
-   "sets_lost": 6,
-   "pts_won": 169,
-   "pts_lost": 190,
-   "form": [
-    "L",
-    "L"
-   ],
    "pos": 6
   },
   {
-   "team": "ALVOLLEY ZELIG",
-   "played": 2,
+   "team": "JURASSICI GOLD",
+   "played": 3,
    "won": 0,
-   "lost": 2,
-   "points": 0,
-   "sets_won": 0,
-   "sets_lost": 6,
-   "pts_won": 109,
-   "pts_lost": 150,
+   "lost": 3,
+   "points": 1,
+   "sets_won": 3,
+   "sets_lost": 9,
+   "pts_won": 247,
+   "pts_lost": 279,
    "form": [
+    "L",
     "L",
     "L"
    ],
    "pos": 7
   }
  ],
- "updated_at": "2026-11-19T21:31:03+00:00"
+ "updated_at": "2026-11-23T22:30:59+00:00"
 }
