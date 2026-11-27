@@ -26,12 +26,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:volleycup-33600@mantegazzarogorotto
-DTSTAMP:20261123T223059Z
+DTSTAMP:20261127T230055Z
 DTSTART;TZID=Europe/Rome:20261127T213000
 DTEND;TZID=Europe/Rome:20261127T233000
-SUMMARY:Jurassici Gold - Mantegazza Rogorotto
+SUMMARY:Jurassici Gold 3-0 Mantegazza Rogorotto
 LOCATION:Palestra Comunale\, Via Quasimodo\,\, Zibido San Giacomo
-DESCRIPTION:Volley Cup\, Top misto\, giornata 5
+DESCRIPTION:Volley Cup\, Top misto\, giornata 5\nParziali: 25-22\, 25-13\,
+  25-17
 GEO:45.367337;9.109895999999999
 END:VEVENT
 END:VCALENDAR
