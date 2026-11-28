@@ -1005,7 +1005,7 @@
   {
    "id": 33595,
    "code": "TOP GIR.A07",
-   "round": 10,
+   "round": 1,
    "datetime": "2027-01-22T21:15:00",
    "postponed": false,
    "home": "VISCONTINI GIALLA",
@@ -1417,5 +1417,5 @@
    "pos": 7
   }
  ],
- "updated_at": "2026-11-27T23:00:55+00:00"
+ "updated_at": "2026-11-28T02:00:53+00:00"
 }
