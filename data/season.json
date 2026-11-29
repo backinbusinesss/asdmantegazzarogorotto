@@ -783,8 +783,24 @@
     "lat": 45.4862308,
     "lng": 9.055163
    },
-   "result": null,
-   "sets": []
+   "result": [
+    3,
+    0
+   ],
+   "sets": [
+    [
+     25,
+     9
+    ],
+    [
+     25,
+     21
+    ],
+    [
+     25,
+     22
+    ]
+   ]
   },
   {
    "id": 33603,
@@ -1329,6 +1345,24 @@
    "pos": 2
   },
   {
+   "team": "ALVOLLEY ZELIG",
+   "played": 4,
+   "won": 2,
+   "lost": 2,
+   "points": 6,
+   "sets_won": 6,
+   "sets_lost": 7,
+   "pts_won": 273,
+   "pts_lost": 280,
+   "form": [
+    "L",
+    "L",
+    "W",
+    "W"
+   ],
+   "pos": 3
+  },
+  {
    "team": "VISCONTINI GIALLA",
    "played": 3,
    "won": 1,
@@ -1343,7 +1377,7 @@
     "L",
     "L"
    ],
-   "pos": 3
+   "pos": 4
   },
   {
    "team": "JURASSICI GOLD",
@@ -1361,40 +1395,24 @@
     "L",
     "W"
    ],
-   "pos": 4
+   "pos": 5
   },
   {
    "team": "BLACK PANTHERS",
-   "played": 4,
+   "played": 5,
    "won": 1,
-   "lost": 3,
+   "lost": 4,
    "points": 4,
    "sets_won": 6,
-   "sets_lost": 10,
-   "pts_won": 358,
-   "pts_lost": 376,
+   "sets_lost": 13,
+   "pts_won": 410,
+   "pts_lost": 451,
    "form": [
     "L",
     "L",
     "W",
+    "L",
     "L"
-   ],
-   "pos": 5
-  },
-  {
-   "team": "ALVOLLEY ZELIG",
-   "played": 3,
-   "won": 1,
-   "lost": 2,
-   "points": 3,
-   "sets_won": 3,
-   "sets_lost": 7,
-   "pts_won": 198,
-   "pts_lost": 228,
-   "form": [
-    "L",
-    "L",
-    "W"
    ],
    "pos": 6
   },
@@ -1417,5 +1435,5 @@
    "pos": 7
   }
  ],
- "updated_at": "2026-11-28T02:00:53+00:00"
+ "updated_at": "2026-11-29T22:00:56+00:00"
 }
