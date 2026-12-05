@@ -911,24 +911,6 @@
    ]
   },
   {
-   "id": 33605,
-   "code": "TOP GIR.A17",
-   "round": 6,
-   "datetime": "2026-12-04T21:15:00",
-   "postponed": false,
-   "home": "BLACK PANTHERS",
-   "away": "JURASSICI GOLD",
-   "venue": {
-    "name": "Pal. Buccinasco",
-    "address": "Via degli Alpini, 48",
-    "city": "Buccinasco",
-    "lat": 45.4333731,
-    "lng": 9.1220764
-   },
-   "result": null,
-   "sets": []
-  },
-  {
    "id": 33599,
    "code": "TOP GIR.A11",
    "round": 7,
@@ -1271,24 +1253,6 @@
    "sets": []
   },
   {
-   "id": 33624,
-   "code": "TOP GIR.A36",
-   "round": 13,
-   "datetime": "2027-02-12T21:30:00",
-   "postponed": false,
-   "home": "MANTEGAZZA ROGOROTTO",
-   "away": "VOLLEY CUP TEAM",
-   "venue": {
-    "name": "Palestra Comunale Airaghi",
-    "address": "Via Paolo Ferrario 82",
-    "city": "Vanzago",
-    "lat": 45.5238205,
-    "lng": 8.9878434
-   },
-   "result": null,
-   "sets": []
-  },
-  {
    "id": 33626,
    "code": "TOP GIR.A38",
    "round": 13,
@@ -1302,6 +1266,24 @@
     "city": "Zibido San Giacomo",
     "lat": 45.367337,
     "lng": 9.109895999999999
+   },
+   "result": null,
+   "sets": []
+  },
+  {
+   "id": 33624,
+   "code": "TOP GIR.A36",
+   "round": 13,
+   "datetime": "2027-02-12T21:30:00",
+   "postponed": false,
+   "home": "MANTEGAZZA ROGOROTTO",
+   "away": "VOLLEY CUP TEAM",
+   "venue": {
+    "name": "Palestra Comunale Airaghi",
+    "address": "Via Paolo Ferrario 82",
+    "city": "Vanzago",
+    "lat": 45.5238205,
+    "lng": 8.9878434
    },
    "result": null,
    "sets": []
@@ -1374,6 +1356,24 @@
     "city": "Lacchiarella",
     "lat": 45.3241709,
     "lng": 9.1398445
+   },
+   "result": null,
+   "sets": []
+  },
+  {
+   "id": 33605,
+   "code": "TOP GIR.A17",
+   "round": 6,
+   "datetime": "2027-02-26T21:15:00",
+   "postponed": false,
+   "home": "BLACK PANTHERS",
+   "away": "JURASSICI GOLD",
+   "venue": {
+    "name": "Pal. Buccinasco",
+    "address": "Via degli Alpini, 48",
+    "city": "Buccinasco",
+    "lat": 45.4333731,
+    "lng": 9.1220764
    },
    "result": null,
    "sets": []
@@ -1511,5 +1511,5 @@
    "pos": 7
   }
  ],
- "updated_at": "2026-12-04T23:31:03+00:00"
+ "updated_at": "2026-12-05T18:00:54+00:00"
 }
