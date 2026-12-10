@@ -925,8 +925,32 @@
     "lat": 45.3241709,
     "lng": 9.1398445
    },
-   "result": null,
-   "sets": []
+   "result": [
+    3,
+    2
+   ],
+   "sets": [
+    [
+     25,
+     18
+    ],
+    [
+     22,
+     25
+    ],
+    [
+     18,
+     25
+    ],
+    [
+     25,
+     18
+    ],
+    [
+     15,
+     9
+    ]
+   ]
   },
   {
    "id": 33598,
@@ -1382,14 +1406,14 @@
  "standings": [
   {
    "team": "VIRTUS BINASCO",
-   "played": 5,
-   "won": 5,
+   "played": 6,
+   "won": 6,
    "lost": 0,
-   "points": 14,
-   "sets_won": 15,
-   "sets_lost": 2,
-   "pts_won": 399,
-   "pts_lost": 302,
+   "points": 16,
+   "sets_won": 18,
+   "sets_lost": 4,
+   "pts_won": 504,
+   "pts_lost": 397,
    "form": [
     "W",
     "W",
@@ -1401,19 +1425,19 @@
   },
   {
    "team": "VOLLEY CUP TEAM",
-   "played": 5,
+   "played": 6,
    "won": 4,
-   "lost": 1,
-   "points": 10,
-   "sets_won": 14,
-   "sets_lost": 9,
-   "pts_won": 511,
-   "pts_lost": 480,
+   "lost": 2,
+   "points": 11,
+   "sets_won": 16,
+   "sets_lost": 12,
+   "pts_won": 606,
+   "pts_lost": 585,
    "form": [
     "W",
     "W",
     "W",
-    "W",
+    "L",
     "L"
    ],
    "pos": 2
@@ -1511,5 +1535,5 @@
    "pos": 7
   }
  ],
- "updated_at": "2026-12-05T18:00:54+00:00"
+ "updated_at": "2026-12-10T23:30:55+00:00"
 }
