@@ -201,8 +201,24 @@
     "lat": 45.4862308,
     "lng": 9.055163
    },
-   "result": null,
-   "sets": []
+   "result": [
+    3,
+    0
+   ],
+   "sets": [
+    [
+     26,
+     24
+    ],
+    [
+     25,
+     16
+    ],
+    [
+     26,
+     24
+    ]
+   ]
   },
   {
    "id": 33612,
@@ -985,8 +1001,24 @@
     "lat": 45.4862308,
     "lng": 9.055163
    },
-   "result": null,
-   "sets": []
+   "result": [
+    3,
+    0
+   ],
+   "sets": [
+    [
+     26,
+     24
+    ],
+    [
+     25,
+     16
+    ],
+    [
+     26,
+     24
+    ]
+   ]
   },
   {
    "id": 33609,
@@ -1444,17 +1476,18 @@
   },
   {
    "team": "ALVOLLEY ZELIG",
-   "played": 4,
-   "won": 2,
+   "played": 5,
+   "won": 3,
    "lost": 2,
-   "points": 6,
-   "sets_won": 6,
+   "points": 9,
+   "sets_won": 9,
    "sets_lost": 7,
-   "pts_won": 273,
-   "pts_lost": 280,
+   "pts_won": 350,
+   "pts_lost": 344,
    "form": [
     "L",
     "L",
+    "W",
     "W",
     "W"
    ],
@@ -1462,20 +1495,20 @@
   },
   {
    "team": "MANTEGAZZA ROGOROTTO",
-   "played": 5,
+   "played": 6,
    "won": 2,
-   "lost": 3,
+   "lost": 4,
    "points": 5,
    "sets_won": 6,
-   "sets_lost": 12,
-   "pts_won": 357,
-   "pts_lost": 424,
+   "sets_lost": 15,
+   "pts_won": 421,
+   "pts_lost": 501,
    "form": [
+    "L",
+    "L",
+    "L",
     "W",
-    "L",
-    "L",
-    "L",
-    "W"
+    "L"
    ],
    "pos": 4
   },
@@ -1535,5 +1568,5 @@
    "pos": 7
   }
  ],
- "updated_at": "2026-12-10T23:30:55+00:00"
+ "updated_at": "2026-12-13T23:00:55+00:00"
 }

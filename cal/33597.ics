@@ -26,12 +26,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:volleycup-33597@mantegazzarogorotto
-DTSTAMP:20261210T233055Z
+DTSTAMP:20261213T230055Z
 DTSTART;TZID=Europe/Rome:20261213T211500
 DTEND;TZID=Europe/Rome:20261213T231500
-SUMMARY:Alvolley Zelig - Mantegazza Rogorotto
+SUMMARY:Alvolley Zelig 3-0 Mantegazza Rogorotto
 LOCATION:Sc.Me. Paolo Sarpi\, Via Grandi\, 12\, Settimo Milanese
-DESCRIPTION:Volley Cup\, Top misto\, giornata 7
+DESCRIPTION:Volley Cup\, Top misto\, giornata 7\nParziali: 26-24\, 25-16\,
+  26-24
 GEO:45.4862308;9.055163
 END:VEVENT
 END:VCALENDAR
