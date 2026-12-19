@@ -1059,8 +1059,32 @@
     "lat": 45.4333731,
     "lng": 9.1220764
    },
-   "result": null,
-   "sets": []
+   "result": [
+    3,
+    2
+   ],
+   "sets": [
+    [
+     25,
+     13
+    ],
+    [
+     22,
+     25
+    ],
+    [
+     25,
+     21
+    ],
+    [
+     15,
+     25
+    ],
+    [
+     15,
+     12
+    ]
+   ]
   },
   {
    "id": 33611,
@@ -1519,22 +1543,41 @@
   },
   {
    "team": "VISCONTINI GIALLA",
-   "played": 5,
+   "played": 6,
    "won": 1,
-   "lost": 4,
-   "points": 6,
-   "sets_won": 10,
-   "sets_lost": 11,
-   "pts_won": 462,
-   "pts_lost": 467,
+   "lost": 5,
+   "points": 7,
+   "sets_won": 12,
+   "sets_lost": 14,
+   "pts_won": 558,
+   "pts_lost": 569,
    "form": [
-    "W",
+    "L",
     "L",
     "L",
     "L",
     "L"
    ],
    "pos": 4
+  },
+  {
+   "team": "BLACK PANTHERS",
+   "played": 6,
+   "won": 2,
+   "lost": 4,
+   "points": 6,
+   "sets_won": 9,
+   "sets_lost": 15,
+   "pts_won": 512,
+   "pts_lost": 547,
+   "form": [
+    "L",
+    "W",
+    "L",
+    "L",
+    "W"
+   ],
+   "pos": 5
   },
   {
    "team": "MANTEGAZZA ROGOROTTO",
@@ -1553,7 +1596,7 @@
     "W",
     "L"
    ],
-   "pos": 5
+   "pos": 6
   },
   {
    "team": "JURASSICI GOLD",
@@ -1572,27 +1615,8 @@
     "W",
     "L"
    ],
-   "pos": 6
-  },
-  {
-   "team": "BLACK PANTHERS",
-   "played": 5,
-   "won": 1,
-   "lost": 4,
-   "points": 4,
-   "sets_won": 6,
-   "sets_lost": 13,
-   "pts_won": 410,
-   "pts_lost": 451,
-   "form": [
-    "L",
-    "L",
-    "W",
-    "L",
-    "L"
-   ],
    "pos": 7
   }
  ],
- "updated_at": "2026-12-15T14:00:55+00:00"
+ "updated_at": "2026-12-19T00:00:58+00:00"
 }
