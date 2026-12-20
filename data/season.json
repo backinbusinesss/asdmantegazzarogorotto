@@ -1101,8 +1101,28 @@
     "lat": 45.367337,
     "lng": 9.109895999999999
    },
-   "result": null,
-   "sets": []
+   "result": [
+    3,
+    1
+   ],
+   "sets": [
+    [
+     20,
+     25
+    ],
+    [
+     25,
+     19
+    ],
+    [
+     26,
+     24
+    ],
+    [
+     25,
+     10
+    ]
+   ]
   },
   {
    "id": 33613,
@@ -1505,18 +1525,18 @@
   },
   {
    "team": "VOLLEY CUP TEAM",
-   "played": 6,
+   "played": 7,
    "won": 4,
-   "lost": 2,
+   "lost": 3,
    "points": 11,
-   "sets_won": 16,
-   "sets_lost": 12,
-   "pts_won": 606,
-   "pts_lost": 585,
+   "sets_won": 17,
+   "sets_lost": 15,
+   "pts_won": 684,
+   "pts_lost": 681,
    "form": [
     "W",
     "W",
-    "W",
+    "L",
     "L",
     "L"
    ],
@@ -1542,6 +1562,25 @@
    "pos": 3
   },
   {
+   "team": "JURASSICI GOLD",
+   "played": 6,
+   "won": 3,
+   "lost": 3,
+   "points": 9,
+   "sets_won": 12,
+   "sets_lost": 12,
+   "pts_won": 530,
+   "pts_lost": 515,
+   "form": [
+    "L",
+    "L",
+    "W",
+    "W",
+    "W"
+   ],
+   "pos": 4
+  },
+  {
    "team": "VISCONTINI GIALLA",
    "played": 6,
    "won": 1,
@@ -1557,25 +1596,6 @@
     "L",
     "L",
     "L"
-   ],
-   "pos": 4
-  },
-  {
-   "team": "JURASSICI GOLD",
-   "played": 5,
-   "won": 2,
-   "lost": 3,
-   "points": 6,
-   "sets_won": 9,
-   "sets_lost": 11,
-   "pts_won": 434,
-   "pts_lost": 437,
-   "form": [
-    "L",
-    "L",
-    "L",
-    "W",
-    "W"
    ],
    "pos": 5
   },
@@ -1618,5 +1638,5 @@
    "pos": 7
   }
  ],
- "updated_at": "2026-12-20T14:31:00+00:00"
+ "updated_at": "2026-12-20T20:00:58+00:00"
 }
