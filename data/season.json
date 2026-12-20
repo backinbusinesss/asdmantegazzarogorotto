@@ -985,7 +985,7 @@
    },
    "result": [
     2,
-    2
+    3
    ],
    "sets": [
     [
@@ -1002,7 +1002,7 @@
     ],
     [
      21,
-     20
+     25
     ],
     [
      14,
@@ -1548,9 +1548,9 @@
    "lost": 5,
    "points": 7,
    "sets_won": 12,
-   "sets_lost": 14,
+   "sets_lost": 15,
    "pts_won": 558,
-   "pts_lost": 569,
+   "pts_lost": 574,
    "form": [
     "L",
     "L",
@@ -1559,6 +1559,25 @@
     "L"
    ],
    "pos": 4
+  },
+  {
+   "team": "JURASSICI GOLD",
+   "played": 5,
+   "won": 2,
+   "lost": 3,
+   "points": 6,
+   "sets_won": 9,
+   "sets_lost": 11,
+   "pts_won": 434,
+   "pts_lost": 437,
+   "form": [
+    "L",
+    "L",
+    "L",
+    "W",
+    "W"
+   ],
+   "pos": 5
   },
   {
    "team": "BLACK PANTHERS",
@@ -1577,7 +1596,7 @@
     "L",
     "W"
    ],
-   "pos": 5
+   "pos": 6
   },
   {
    "team": "MANTEGAZZA ROGOROTTO",
@@ -1596,27 +1615,8 @@
     "W",
     "L"
    ],
-   "pos": 6
-  },
-  {
-   "team": "JURASSICI GOLD",
-   "played": 5,
-   "won": 1,
-   "lost": 4,
-   "points": 5,
-   "sets_won": 8,
-   "sets_lost": 11,
-   "pts_won": 429,
-   "pts_lost": 437,
-   "form": [
-    "L",
-    "L",
-    "L",
-    "W",
-    "L"
-   ],
    "pos": 7
   }
  ],
- "updated_at": "2026-12-19T00:00:58+00:00"
+ "updated_at": "2026-12-20T14:31:00+00:00"
 }
